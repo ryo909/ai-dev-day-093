@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツールです。">
+  <title>Day093 — 返す物手渡しマップ</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div id="app" data-ui-variant="route" data-primary-layout="handoff_editor_with_route_map">
+    <section class="first-view first-view--route" data-ready-role="first-view">
+      <div class="first-view__top">
+        <div>
+          <p class="mini-label">Day093</p>
+          <p class="first-view__eyebrow">玄関ルートブルー</p>
+        </div>
+        <a class="intro-link" href="https://github.com/ryo909/ai-dev-day-093" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="first-view__grid">
+        <article class="fv-block" data-ready-role="identity-block">
+          <p class="fv-kicker">何のツールか</p>
+          <h1 data-ready-role="title">返す物手渡しマップ</h1>
+          <p class="fv-purpose">外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツールです。</p>
+          <div class="fv-context"><span>こんな時に使う</span><strong>出かける前、今日会う相手に返す物や受け取る物が抜けていないか確認する時に使います。</strong></div>
+          <ol class="fv-steps"><li>項目を入れる</li><li>追加や編集をする</li><li>結果を見る</li></ol>
+        </article>
+        <article class="fv-block" data-ready-role="start-block">
+          <p class="fv-kicker">最初にやること</p>
+          <h2>物・相手・袋を足す</h2>
+          <p class="fv-helper">サンプルは編集用です。自分の項目を追加・編集・削除できます。</p>
+          <button id="sampleFillBtn" class="primary-intro-btn" data-ready-role="primary-cta">今日会う相手で試す</button>
+          <p class="fv-inline-note">今日の手渡しルートと未梱包タグを見る。</p>
+        </article>
+        <article class="fv-block" data-ready-role="output-preview">
+          <p class="fv-kicker">押すと返るもの</p>
+          <h2>今日の手渡し順です</h2>
+          <p class="fv-preview-copy">玄関から予定地までの細い線に物タグがぶら下がり、未梱包だけ赤い袋ピンで残る画面</p>
+          <div class="fv-preview-tokens"><span class="preview-token">今日の手渡しルートと未梱包カード</span><span class="preview-token">物理手渡しルートマップ</span><span class="preview-token">会う相手、借り物、受け渡し場所が毎回違うから。</span></div>
+          <div class="fv-preview-card"><span>今日持って出る袋</span><strong>今日の手渡しルートと未梱包カード</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <main class="tool-shell tool-shell--route">
+      <section class="work-card input-card">
+        <div class="section-head">
+          <span>物・相手・袋を足す</span>
+          <button id="addRowBtn" class="secondary-btn">項目を追加</button>
+        </div>
+        <p class="hint">入力欄は自由に書き換えられます。削除しても結果がすぐ変わります。</p>
+        <div id="rowEditor" class="row-editor"></div>
+      </section>
+      <section class="work-card result-card-main">
+        <div class="section-head">
+          <span>今日持って出る袋</span>
+          <strong id="heroStat">準備中</strong>
+        </div>
+        <p id="resultLead" class="hint">本、充電器、保存容器のサンプルを編集すると、手渡し順と袋タグがすぐ変わる。</p>
+        <div id="statusStrip" class="status-strip"></div>
+        <div id="briefResultZone" class="result-zone"></div>
+      </section>
+      <section class="work-card guide-card">
+        <div class="section-head"><span>手渡しルートの見どころ</span></div>
+        <p>物名、相手、会う場所、持ち運び袋、返却期限を入れると、今日の手渡し順と未梱包タグが地図のように並ぶ。</p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "day": "Day093",
+  "title": "返す物手渡しマップ",
+  "purpose_line_ja": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツールです。",
+  "use_case_line_ja": "出かける前、今日会う相手に返す物や受け取る物が抜けていないか確認する時に使います。",
+  "input_panel_title": "物・相手・袋を足す",
+  "input_label": "item_person_place_bag_rows",
+  "start_sample": "借りた本 / 佐藤さん | 充電器 / 田中さん | 保存容器 / 妹",
+  "how_it_works_line_ja": "今日の手渡しルートと未梱包タグを見る。",
+  "main_cta": "今日会う相手で試す",
+  "output_label": "今日の手渡し順です",
+  "output_preview_sample": "玄関から予定地までの細い線に物タグがぶら下がり、未梱包だけ赤い袋ピンで残る画面",
+  "output_preview_result": "今日の手渡しルートと未梱包カード",
+  "result_object_label": "今日持って出る袋",
+  "preview_tokens": [
+    "物理手渡しルートマップ",
+    "日常実用",
+    "今日の手渡しルートと未梱包カード"
+  ],
+  "ui_variant": "route",
+  "palette_motif": "玄関ルートブルー"
+}

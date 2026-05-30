@@ -1,0 +1,199 @@
+{
+  "day": "Day093",
+  "title": "Borrowed Return Handoff Map",
+  "description": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツール",
+  "genre": "productivity",
+  "theme": "Custom",
+  "story_summary": "出かける前、今日会う相手に返す物や受け取る物が抜けていないか確認する時 / 玄関を出る前に、持つ袋と渡す相手を確定できる。",
+  "tool_name": "Borrowed Return Handoff Map",
+  "core_action": "handoff_route_build",
+  "twist": "散らばった貸し借りが、玄関で持てる小さなルートになる。",
+  "one_sentence": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツール",
+  "display_name_ja": "返す物手渡しマップ",
+  "purpose_line_ja": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツールです。",
+  "use_case_line_ja": "出かける前、今日会う相手に返す物や受け取る物が抜けていないか確認する時に使います。",
+  "how_it_works_line_ja": "今日の手渡しルートと未梱包タグを見る。",
+  "simple_steps_ja": [
+    "項目を入れる",
+    "追加や編集をする",
+    "結果を見る"
+  ],
+  "one_line_concept": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツール",
+  "value_category": "日常実用",
+  "target_moment": "出かける前、今日会う相手に返す物や受け取る物が抜けていないか確認する時",
+  "user_pain": "チャットを見返しても、物・相手・場所・袋がつながらず、玄関を出てから思い出す。",
+  "current_workaround": "チャット検索、玄関メモ、カバンに入れっぱなし、会った時の記憶頼み。",
+  "why_this_wins": "物名、相手、会う場所、持ち運び袋、返却期限を入れると、今日の手渡し順と未梱包タグが地図のように並ぶ。",
+  "primary_payoff": "玄関を出る前に、持つ袋と渡す相手を確定できる。",
+  "repeat_reason": "会う相手、借り物、受け渡し場所が毎回違うから。",
+  "first_20_seconds_flow": [
+    "借りた物・貸した物を自由入力で追加する",
+    "相手、会う場所、袋、期限を編集する",
+    "今日の手渡しルートと未梱包タグを見る"
+  ],
+  "input_model": "item_person_place_bag_rows",
+  "tool_shape": "物理手渡しルートマップ",
+  "practical_use_requirements": {
+    "free_input": true,
+    "sample_as_starting_point": true,
+    "user_can_add_items": true,
+    "user_can_edit_items": true,
+    "user_can_delete_items": true,
+    "result_changes_with_input": true,
+    "fixed_default_choices_only_forbidden": true
+  },
+  "output_artifact": "今日の手渡しルートと未梱包カード",
+  "empty_state_value": "本、充電器、保存容器のサンプルを編集すると、手渡し順と袋タグがすぐ変わる。",
+  "delight_hook": "散らばった貸し借りが、玄関で持てる小さなルートになる。",
+  "share_hook": "相手ごとの受け渡しカードをそのままチャットに送れる。",
+  "interaction_hook": "最初の20秒で入力に応じた結果が変わる",
+  "capture_hook": "玄関から予定地までの細い線に物タグがぶら下がり、未梱包だけ赤い袋ピンで残る画面",
+  "media_ready_score": 4,
+  "build_to_value_ratio": 5,
+  "problem_family": "borrowed_item_handoff",
+  "input_mode": "editable_handoff_rows",
+  "interaction_pattern": "route_pin_arrange",
+  "output_mode": "handoff_route_cards",
+  "output_label": "今日の手渡し順です",
+  "visual_shape": "bag_route_map",
+  "emotional_payoff": "返し忘れの気まずさを出発前に減らせる",
+  "social_angle": "utility",
+  "visual_hook": "玄関から予定地までの細い線に物タグがぶら下がり、未梱包だけ赤い袋ピンで残る画面",
+  "source_batch_id": "batch-093-099",
+  "family": "borrowed_item_handoff",
+  "mechanic": "route_pin_arrange",
+  "input_style": "editable_handoff_rows",
+  "output_style": "handoff_route_cards",
+  "audience_promise": "玄関を出る前に、持つ袋と渡す相手を確定できる。",
+  "publish_hook": "物名、相手、会う場所、持ち運び袋、返却期限を入れると、今日の手渡し順と未梱包タグが地図のように並ぶ。",
+  "engine": "brief_locked_rows",
+  "interaction_archetype": "route_pin_arrange",
+  "page_archetype": "handoff_editor_with_route_map",
+  "ui_variant": "route",
+  "intro_variant": "handoff_route",
+  "interaction_model": "editable_handoff_rows_to_bag_route",
+  "primary_layout": "handoff_editor_with_route_map",
+  "result_presentation_style": "route_line_and_unpackaged_tags",
+  "palette_motif": "玄関ルートブルー",
+  "main_cta": "今日会う相手で試す",
+  "input_panel_title": "物・相手・袋を足す",
+  "sample_panel_title": "外出前の返却で試す",
+  "guide_panel_title": "手渡しルートの見どころ",
+  "hero_panel_label": "今日持って出る袋",
+  "output_shape": "bag_route_map",
+  "state_model": "route_pin_arrange_state",
+  "core_loop": "editable_handoff_rows -> route_pin_arrange -> handoff_route_cards",
+  "component_pack": "bag_route_map+handoff_route_cards",
+  "scaffold_id": "locked_brief_workbench",
+  "single_shot_text_generator": false,
+  "original_twist": "散らばった貸し借りが、玄関で持てる小さなルートになる。",
+  "original_one_sentence": "外出前に、借りた物・貸した物を誰にどこで渡すか一枚の手渡しルートにするツール",
+  "enhancement_source": "",
+  "enhancement_candidate_id": "",
+  "enhancement_adopted": false,
+  "kill_condition": [
+    "使う瞬間が一文で言えない",
+    "結果物が入力に応じて変わらない",
+    "既存ツールの見た目差分だけになる"
+  ],
+  "plan_scores": {
+    "moment_clarity": 5,
+    "value_speed": 5,
+    "workaround_advantage": 4,
+    "output_strength": 5,
+    "repeatability": 4,
+    "delight_shareability": 4,
+    "build_efficiency": 5
+  },
+  "portfolio_decision": "Pass",
+  "biggest_weakness": "貸し借り管理に寄せるとただのリストになる",
+  "revision_note": "管理台帳ではなく、今日持って出る袋と手渡し順に絞る。",
+  "revise_priorities": [],
+  "adopted_next_batch_complexity": false,
+  "adopted_next_batch_components": false,
+  "adopted_next_batch_enhancement": false,
+  "next_batch_plan_source": "",
+  "next_batch_slot": null,
+  "next_batch_recommended_components": [],
+  "next_batch_recommended_enhancement": false,
+  "keywords": [
+    "日常実用",
+    "物理手渡しルートマップ",
+    "borrowed_item_handoff"
+  ],
+  "repo_name": "ai-dev-day-093",
+  "pages_url": "https://ryo909.github.io/ai-dev-day-093/",
+  "youtube_enabled": false,
+  "build_config": {
+    "ui_variant": "route",
+    "intro_variant": "handoff_route",
+    "interaction_model": "editable_handoff_rows_to_bag_route",
+    "primary_layout": "handoff_editor_with_route_map",
+    "result_presentation_style": "route_line_and_unpackaged_tags",
+    "palette_motif": "玄関ルートブルー",
+    "main_cta": "今日会う相手で試す",
+    "input_panel_title": "物・相手・袋を足す",
+    "sample_panel_title": "外出前の返却で試す",
+    "guide_panel_title": "手渡しルートの見どころ",
+    "hero_panel_label": "今日持って出る袋",
+    "output_label": "今日の手渡し順です",
+    "theme": {
+      "a": "#2457ff",
+      "b": "#00a8cc",
+      "bg": "#f5f9ff",
+      "panel": "#ffffff",
+      "ink": "#132238"
+    },
+    "fields": [
+      {
+        "key": "item",
+        "label": "物",
+        "placeholder": "本"
+      },
+      {
+        "key": "person",
+        "label": "相手",
+        "placeholder": "佐藤さん"
+      },
+      {
+        "key": "place",
+        "label": "会う場所",
+        "placeholder": "駅前"
+      },
+      {
+        "key": "bag",
+        "label": "袋",
+        "placeholder": "青い手提げ"
+      },
+      {
+        "key": "packed",
+        "label": "梱包",
+        "placeholder": "済 / まだ"
+      }
+    ],
+    "sample": [
+      {
+        "item": "借りた本",
+        "person": "佐藤さん",
+        "place": "駅前",
+        "bag": "青い手提げ",
+        "packed": "済"
+      },
+      {
+        "item": "充電器",
+        "person": "田中さん",
+        "place": "オフィス",
+        "bag": "PCバッグ",
+        "packed": "まだ"
+      },
+      {
+        "item": "保存容器",
+        "person": "妹",
+        "place": "実家",
+        "bag": "紙袋",
+        "packed": "済"
+      }
+    ],
+    "options": {}
+  }
+}

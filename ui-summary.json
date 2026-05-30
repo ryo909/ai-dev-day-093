@@ -1,0 +1,11 @@
+{
+  "title": "返す物手渡しマップ",
+  "archetype": "route_pin_arrange",
+  "interaction_model": "editable_handoff_rows_to_bag_route",
+  "primary_layout": "handoff_editor_with_route_map",
+  "result_presentation_style": "route_line_and_unpackaged_tags",
+  "palette_motif": "玄関ルートブルー",
+  "main_cta": "今日会う相手で試す",
+  "intro_variant": "handoff_route",
+  "ui_variant": "route"
+}
